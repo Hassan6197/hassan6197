@@ -93,17 +93,6 @@ I build AI features as product systems, not isolated demos.
 - Cut one AI product’s session cost from about **$11 to $1.60**, a reduction of roughly **85%**
 - Carried AI features through interface design, QA, deployment, monitoring, and production fixes
 
-## GitHub stats
-
-<p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=hassan6197&show_icons=true&hide_border=true&theme=transparent" alt="Hassan's GitHub stats">
-  <img height="165" src="https://streak-stats.demolab.com?user=hassan6197&hide_border=true&theme=transparent" alt="Hassan's GitHub streak">
-</p>
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=hassan6197&layout=compact&hide_border=true&theme=transparent" alt="Most used languages">
-</p>
-
 ## Contact
 
 I’m open to product engineering roles, technical collaborations, and client work where ownership matters.
